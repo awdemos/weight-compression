@@ -8,7 +8,7 @@ export const meta = {
   ],
 }
 
-const DATA = args?.data || 'C:/Users/bbell/AppData/Local/Temp/claude/C--dev-compression/771b35d1-71b7-45b9-9704-7ab4517510e6/scratchpad/survey_real'
+const DATA = args?.data || 'C:/Users/bbell/AppData/Local/Temp/assistant-model/C--dev-compression/771b35d1-71b7-45b9-9704-7ab4517510e6/scratchpad/survey_real'
 const MODEL = args?.model || 'C:/dev/compression/models/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16/hf_snapshot'
 const LEDGER = 'C:/dev/compression/research/notes/findings-ledger.md'
 
