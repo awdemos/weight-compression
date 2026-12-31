@@ -1,5 +1,7 @@
 # weight-compression
 
+[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/awdemos)
+
 Lossless compression for BF16 (brain float 16, a 16-bit floating point format) LLM weights. The compressed weights are roughly 25-30% smaller than the original, and decompressing them gives back bytes identical to the input, so there is no quantization error and no quality tradeoff. The compressed data is laid out in a fixed-width form, meaning a matrix multiply kernel can read it without a variable-length decode step. The results here are from the whole NVIDIA Nemotron-3-Nano-30B-A3B-BF16 model: all 6,174 BF16 tensors reconstruct exactly.
 
 - **Read it:** the visual writeup is live at https://brianbell-x.github.io/weight-compression/, and the same page is in the repo at [index.html](index.html), with the candidate 0009 version at [writeup/index.html](research/candidates/0009-fusible-exponent-codebook/writeup/index.html).
